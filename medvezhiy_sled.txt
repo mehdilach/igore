@@ -1,1 +1,1 @@
-translated-response-removal-spatial.trycloudflare.com
+pools-variables-kyle-bizrate.trycloudflare.com
